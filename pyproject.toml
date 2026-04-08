@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "ml-math"
+version = "0.1.0"
+description = "Proyecto para explorar funciones matemáticas básicas y su aplicación en machine learning."
+authors = ["dacors-m <noreply@example.com>"]
+readme = "README.md"
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+numpy = "^1.26"
+matplotlib = "^3.10"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+ipykernel = "^7.2.0"
